@@ -7,7 +7,7 @@ The project focuses on understanding memory management, pointer manipulation, an
 Features:
 
 Template-based generic design
-279 manually implemented functions
+279 manually implemented functions 
 Dynamic Array
 Singly & Doubly Linked Lists (Linear & Circular)
 Stack and Queue
